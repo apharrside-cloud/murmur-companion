@@ -2,7 +2,7 @@
 
 <p align="center"><img src="docs/icon.png" width="128" alt="Murmur Companion icon"></p>
 
-**Website and download page: [murmur.pharrlabs.com](https://murmur.pharrlabs.com)** · [Releases](https://github.com/apharrside-cloud/murmur-companion/releases)
+> **Retired, December 2026.** This project is no longer maintained and its website is closed. The code and past [releases](https://github.com/apharrside-cloud/murmur-companion/releases) stay here for reference.
 
 An **unofficial Android companion app for [Murmur](https://github.com/getumbrel/murmur)**, the web interface for [Hermes Agent](https://github.com/NousResearch/hermes-agent). It adds what a browser tab on a phone does badly: push notifications you can answer from the notification shade, home-screen widgets, Quick Settings tiles and a voice-capture button.
 
